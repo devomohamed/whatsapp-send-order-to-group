@@ -1,0 +1,11 @@
+{
+  "watch": ["index.js", ".env"],
+  "ignore": [
+    "node_modules",
+    "*.data.json",
+    "_IGNORE_*",
+    "session",
+    "*.log"
+  ],
+  "ext": "js,json,env"
+}

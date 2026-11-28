@@ -1,0 +1,14 @@
+node_modules/
+
+# Environment files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# open-wa session data
+*.data.json
+session/
+_IGNORE_*
+
+# Logs
+*.log
